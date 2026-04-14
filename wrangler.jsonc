@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "websitekms2",
+  "compatibility_date": "2026-04-14",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "KMS Website"
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}
